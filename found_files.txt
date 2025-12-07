@@ -1,0 +1,196 @@
+/home/ronaldyfan/Lab03/sample.txt
+/home/ronaldyfan/Lab03/sample_no_blank.txt
+/home/ronaldyfan/Lab03/contacts_updated.txt
+/home/ronaldyfan/Lab03/sales.txt
+/home/ronaldyfan/Lab03/contacts.txt
+/home/ronaldyfan/Lab03/contacts_processed.txt
+/home/ronaldyfan/.pki/nssdb/pkcs11.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/pkcs11.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765056965254.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765050692621.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765089445274.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765093481773.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765050789508.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765061146438.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765050494430.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765014372271.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765060218217.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765057470009.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765061109132.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765089728215.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/weave/logs/error-sync-1765050587654.txt
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/dhl6hbtb.default/serviceworker.txt
+/home/ronaldyfan/.vscode/extensions/ms-vscode-remote.remote-containers-0.431.1/ThirdPartyNotices.txt
+/home/ronaldyfan/.vscode/extensions/ms-vscode-remote.remote-containers-0.431.1/LICENSE.txt
+/home/ronaldyfan/.vscode/extensions/ms-vscode-remote.remote-containers-0.431.1/dev-containers-user-cli/ThirdPartyNotices.txt
+/home/ronaldyfan/.vscode/extensions/ms-vscode-remote.remote-containers-0.431.1/dev-containers-user-cli/LICENSE.txt
+/home/ronaldyfan/.vscode/extensions/github.copilot-1.388.0/LICENSE.txt
+/home/ronaldyfan/.vscode/extensions/github.copilot-chat-0.33.4/ThirdPartyNotices.txt
+/home/ronaldyfan/.vscode/extensions/github.copilot-chat-0.33.4/LICENSE.txt
+/home/ronaldyfan/Lab04/dir2_files.txt
+/home/ronaldyfan/Lab04/found_files.txt
+/home/ronaldyfan/Lab04/unsorted_data.txt
+/home/ronaldyfan/Lab04/dir1_files.txt
+/home/ronaldyfan/Lab04/numbers_copy.txt
+/home/ronaldyfan/Lab04/files_list.txt
+/home/ronaldyfan/Lab04/directory_info.txt
+/home/ronaldyfan/Lab04/numbers.txt
+/home/ronaldyfan/Lab04/users.txt
+/home/ronaldyfan/Lab04/timestamp.txt
+/home/ronaldyfan/Documents/Ronald Backup/Work Backup/Downloads/github-recovery-codes.txt
+/home/ronaldyfan/Documents/Ronald Backup/Work Backup/Desktop/cookie-clicker/node_modules/baseline-browser-mapping/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/Work Backup/Desktop/cookie-clicker/node_modules/punycode/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/Work Backup/Desktop/cookie-clicker/node_modules/jsesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/Work Backup/Desktop/cookie-clicker/node_modules/esquery/license.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02/lab02/documents/frontend/issues.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02/lab02/documents/frontend/design.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02/lab02/documents/backend/issues.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02/lab02/documents/backend/api.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02/lab02/pictures/jan/locations.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02/lab02/pictures/feb/locations.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02/lab02/pictures/march/locations.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02 - Copy/lab02/documents/frontend/issues.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02 - Copy/lab02/documents/frontend/design.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02 - Copy/lab02/documents/backend/issues.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02 - Copy/lab02/documents/backend/api.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02 - Copy/lab02/pictures/jan/locations.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02 - Copy/lab02/pictures/feb/locations.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lab02 - Copy/lab02/pictures/march/locations.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2/node_modules/baseline-browser-mapping/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2/node_modules/punycode/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2/node_modules/jsesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2/node_modules/esquery/license.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/signal-exit@4.1.0/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/tslib@1.14.1/node_modules/tslib/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/tslib@1.14.1/node_modules/tslib/CopyrightNotice.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/ethers@6.15.0/node_modules/ethers/src.ts/utils/test.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/cssesc@3.0.0/node_modules/cssesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/typescript@5.9.3/node_modules/typescript/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/typescript@5.9.3/node_modules/typescript/ThirdPartyNoticeText.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/ethjs-unit@0.1.6/node_modules/ethjs-unit/lib/index.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/scrypt-js@3.0.1/node_modules/scrypt-js/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/lru_map@0.3.3/node_modules/lru_map/benchmark.out.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/baseline-browser-mapping@2.8.31/node_modules/baseline-browser-mapping/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/aes-js@4.0.0-beta.5/node_modules/aes-js/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/wordwrap@1.0.0/node_modules/wordwrap/test/idleness.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/blakejs@1.2.1/node_modules/blakejs/generated_test_vectors.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/buffer-equal-constant-time@1.0.1/node_modules/buffer-equal-constant-time/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/js-sha3@0.8.0/node_modules/js-sha3/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/emoji-regex@8.0.0/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/esquery@1.6.0/node_modules/esquery/license.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/chai-as-promised@7.1.2_chai@4.5.0/node_modules/chai-as-promised/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/obliterator@2.0.5/node_modules/obliterator/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/string.prototype.repeat@1.0.0/node_modules/string.prototype.repeat/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/yargs-parser@20.2.9/node_modules/yargs-parser/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/utf8@3.0.0/node_modules/utf8/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/mnemonist@0.38.5/node_modules/mnemonist/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/aes-js@3.0.0/node_modules/aes-js/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/apg-js@4.4.0/node_modules/apg-js/dist/desc.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/mkdirp@0.5.6/node_modules/mkdirp/bin/usage.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/tslib@2.8.1/node_modules/tslib/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/tslib@2.8.1/node_modules/tslib/CopyrightNotice.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/cliui@7.0.4/node_modules/cliui/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/tslib@2.7.0/node_modules/tslib/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/tslib@2.7.0/node_modules/tslib/CopyrightNotice.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/he@1.2.0/node_modules/he/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/undici@5.29.0/node_modules/undici/lib/llhttp/wasm_build_env.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/punycode@2.3.1/node_modules/punycode/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/workerpool@6.5.1/node_modules/workerpool/dist/workerpool.min.js.LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/setimmediate@1.0.5/node_modules/setimmediate/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/node_modules/.pnpm/hardhat@2.27.0_ts-node@10.9.2_@types+node@22.7.5_typescript@5.9.3__typescript@5.9.3/node_modules/hardhat/recommended-gitignore.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/backend/requirements.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/backend/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/backend/node_modules/.ignored_typescript/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/backend/node_modules/.ignored_typescript/ThirdPartyNoticeText.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/backend/node_modules/punycode/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization - Copy/backend/node_modules/esquery/license.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n - Copy/versions/node/24.11.1/lib/node_modules/npm/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n - Copy/versions/node/24.11.1/lib/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n - Copy/versions/node/24.11.1/lib/node_modules/npm/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n - Copy/versions/node/25.2.1/lib/node_modules/npm/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n - Copy/versions/node/25.2.1/lib/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n - Copy/versions/node/25.2.1/lib/node_modules/npm/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/frontend/node_modules/aws-cdk-lib/node_modules/punycode/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/frontend/node_modules/aws-cdk-lib/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/frontend/node_modules/aws-cdk-lib/aws-certificatemanager/suffixes/README.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/immediate/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/string-width-cjs/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/punycode/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/buffer-equal-constant-time/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/ansi-align/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/@isaacs/cliui/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/setimmediate/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/wrap-ansi-cjs/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/options.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/topics.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/authors.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/whoami.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/logo.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/config.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/help.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/nodemon/doc/cli/usage.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/aws-sdk/NOTICE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/aws-sdk/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/aws-sdk/dist/BUNDLE_LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/mkdirp/bin/usage.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/deal-pipeline/backend/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/cliui/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/mnemonist/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/rxjs/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/whatwg-url/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/bson/vendor/base64/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/tslib/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/tslib/CopyrightNotice.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/yargs-parser/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/sift/MIT-LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/obliterator/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/STL-App/node_modules/.punycode-UNc2Vq3J/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib/node_modules/npm/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib/node_modules/npm/node_modules/wrap-ansi/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib/node_modules/npm/node_modules/@isaacs/cliui/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib/node_modules/npm/node_modules/@isaacs/cliui/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib/node_modules/npm/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib - Copy/node_modules/npm/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib - Copy/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib - Copy/node_modules/npm/node_modules/wrap-ansi/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib - Copy/node_modules/npm/node_modules/@isaacs/cliui/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib - Copy/node_modules/npm/node_modules/@isaacs/cliui/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/lib - Copy/node_modules/npm/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/24.11.1/lib/node_modules/npm/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/24.11.1/lib/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/24.11.1/lib/node_modules/npm/node_modules/@isaacs/cliui/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/24.11.1/lib/node_modules/npm/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/25.2.1/lib/node_modules/npm/node_modules/signal-exit/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/25.2.1/lib/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/25.2.1/lib/node_modules/npm/node_modules/@isaacs/cliui/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/n/versions/node/25.2.1/lib/node_modules/npm/node_modules/emoji-regex/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2 - Copy/node_modules/baseline-browser-mapping/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2 - Copy/node_modules/punycode/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2 - Copy/node_modules/jsesc/LICENSE-MIT.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/my-dashboard2 - Copy/node_modules/esquery/license.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization/backend/requirements.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization/backend/node_modules/.ignored_typescript/LICENSE.txt
+/home/ronaldyfan/Documents/Ronald Backup/projects/real-estate-tokenization/backend/node_modules/.ignored_typescript/ThirdPartyNoticeText.txt
+/home/ronaldyfan/.config/google-chrome/Default/Service Worker/CacheStorage/ed76006d9cb8b3562c188472c680ea414a23f9e6/index.txt
+/home/ronaldyfan/.config/google-chrome/Default/Extensions/eimadpbcbfnmbkopoojfekhnkhdbieeh/4.9.115_0/ui/assets/fonts/LICENSE.txt
+/home/ronaldyfan/.config/google-chrome/optimization_guide_model_store/15/E6DC4029A1E4B4C1/E19698028C7B9A59/VERSION.txt
+/home/ronaldyfan/.config/google-chrome/optimization_guide_model_store/24/E6DC4029A1E4B4C1/2F2B397E4F6BA79C/enus_denylist_encoded_241007.txt
+/home/ronaldyfan/.config/google-chrome/optimization_guide_model_store/24/E6DC4029A1E4B4C1/2F2B397E4F6BA79C/vocab_en-us.txt
+/home/ronaldyfan/.config/google-chrome/ZxcvbnData/3/passwords.txt
+/home/ronaldyfan/.config/google-chrome/ZxcvbnData/3/surnames.txt
+/home/ronaldyfan/.config/google-chrome/ZxcvbnData/3/us_tv_and_film.txt
+/home/ronaldyfan/.config/google-chrome/ZxcvbnData/3/female_names.txt
+/home/ronaldyfan/.config/google-chrome/ZxcvbnData/3/male_names.txt
+/home/ronaldyfan/.config/google-chrome/ZxcvbnData/3/english_wikipedia.txt
+/home/ronaldyfan/.config/google-chrome/Subresource Filter/Unindexed Rules/9.64.0/LICENSE.txt
+/home/ronaldyfan/.config/Code/WebStorage/1/CacheStorage/index.txt
+/home/ronaldyfan/Lab02/project/documents/frontend/issues.txt
+/home/ronaldyfan/Lab02/project/documents/frontend/design.txt
+/home/ronaldyfan/Lab02/project/documents/backend/issues.txt
+/home/ronaldyfan/Lab02/project/documents/backend/api.txt
+/home/ronaldyfan/Lab02/project/pictures/jan/locations.txt
+/home/ronaldyfan/Lab02/project/pictures/feb/locations.txt
+/home/ronaldyfan/Lab02/project/pictures/march/locations.txt

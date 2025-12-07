@@ -1,0 +1,201 @@
+/home/ronaldyfan/Lab03/system_critical.log
+/home/ronaldyfan/Lab03/system.log
+/home/ronaldyfan/snap/firefox/common/.mozilla/firefox/Crash Reports/crash_helper_server.log
+/home/ronaldyfan/Lab04/all_output.log
+/home/ronaldyfan/Lab04/errors.log
+/home/ronaldyfan/Lab04/server.log
+/home/ronaldyfan/Lab04/find_errors.log
+/home/ronaldyfan/.config/google-chrome/Default/Service Worker/Database/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Extension Rules/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Storage/ext/nmmhkkegccagdldgiimedpiccmgmieda/def/Local Storage/leveldb/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Storage/ext/nmmhkkegccagdldgiimedpiccmgmieda/def/Session Storage/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/GCM Store/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/GCM Store/Encryption/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Extension Scripts/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Site Characteristics Database/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Sync Data/LevelDB/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/IndexedDB/chrome-extension_nkbihfbeogaeaoehlefnkodbefgpgknn_0.indexeddb.leveldb/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Local Storage/leveldb/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/shared_proto_db/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/shared_proto_db/metadata/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Sync Extension Settings/eimadpbcbfnmbkopoojfekhnkhdbieeh/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Session Storage/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Local Extension Settings/ghbmnnjooekpmoecnnnilnnbdlolhkhi/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Local Extension Settings/fmkadmapgofadopljbjfkapdkoienihi/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Local Extension Settings/nkbihfbeogaeaoehlefnkodbefgpgknn/000032.log
+/home/ronaldyfan/.config/google-chrome/Default/Local Extension Settings/eimadpbcbfnmbkopoojfekhnkhdbieeh/000003.log
+/home/ronaldyfan/.config/google-chrome/Default/Extension State/000003.log
+/home/ronaldyfan/.config/libreoffice/4/user/GraphicsRenderTests.log
+/home/ronaldyfan/.config/Code/Service Worker/Database/000003.log
+/home/ronaldyfan/.config/Code/Local Storage/leveldb/000003.log
+/home/ronaldyfan/.config/Code/Session Storage/000003.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/remoteTunnelService.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/terminal.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/sharedprocess.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/userDataSync.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/output_20251206T185725/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window1/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/output_20251206T185848/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/window2/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/telemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/network-shared.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/editSessions.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/ptyhost.log
+/home/ronaldyfan/.config/Code/logs/20251206T185724/main.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/remoteTunnelService.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/terminal.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/sharedprocess.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/userDataSync.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/window1/output_20251206T015059/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/telemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/network-shared.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/editSessions.log
+/home/ronaldyfan/.config/Code/logs/20251206T015056/main.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/remoteTunnelService.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/terminal.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/sharedprocess.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/userDataSync.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/textModelChanges.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/output_20251206T230718/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/vscode.microsoft-authentication/Microsoft Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/GitHub.copilot-chat/GitHub Copilot Chat.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/vscode.markdown-language-features/Markdown.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/ms-vscode-remote.remote-containers/remoteContainers-2025-12-07T07-07-19.243Z.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/vscode.json-language-features/JSON Language Server.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window1/exthost/output_logging_20251206T230718/1-GitHub Copilot Log (Code References).log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/textModelChanges.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/output_20251207T000615/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/vscode.microsoft-authentication/Microsoft Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/output_logging_20251207T000614/1-GitHub Copilot Log (Code References).log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/GitHub.copilot-chat/GitHub Copilot Chat.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/vscode.markdown-language-features/Markdown.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/ms-vscode-remote.remote-containers/remoteContainers-2025-12-07T08-06-16.130Z.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/window2/exthost/vscode.json-language-features/JSON Language Server.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/telemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/network-shared.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/editSessions.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/ptyhost.log
+/home/ronaldyfan/.config/Code/logs/20251206T230716/main.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/remoteTunnelService.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/terminal.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/sharedprocess.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/userDataSync.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/output_20251206T185917/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window1/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/textModelChanges.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/output_20251206T185949/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/vscode.markdown-language-features/Markdown.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/ms-vscode-remote.remote-containers/remoteContainers-2025-12-07T03-01-33.029Z.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/window2/exthost/vscode.json-language-features/JSON Language Server.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/telemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/network-shared.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/editSessions.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/ptyhost.log
+/home/ronaldyfan/.config/Code/logs/20251206T185916/main.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/remoteTunnelService.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/terminal.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/sharedprocess.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/userDataSync.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/output_20251206T010238/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/window1/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/telemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/network-shared.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/editSessions.log
+/home/ronaldyfan/.config/Code/logs/20251206T010237/main.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/remoteTunnelService.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/terminal.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/sharedprocess.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/userDataSync.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/output_20251206T224006/tasks.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/textModelChanges.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/network.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/views.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/notebook.rendering.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/renderer.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/vscode.microsoft-authentication/Microsoft Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/vscode.github/GitHub.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/GitHub.copilot/GitHub Copilot.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/GitHub.copilot-chat/GitHub Copilot Chat.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/vscode.markdown-language-features/Markdown.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/exthost.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/extHostTelemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/output_logging_20251206T224006/1-GitHub Copilot Log (Code References).log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/ms-vscode-remote.remote-containers/remoteContainers-2025-12-07T06-40-07.227Z.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/vscode.git/Git.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/window1/exthost/vscode.json-language-features/JSON Language Server.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/telemetry.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/network-shared.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/editSessions.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/ptyhost.log
+/home/ronaldyfan/.config/Code/logs/20251206T224004/main.log
+/home/ronaldyfan/.local/share/kactivitymanagerd/resources/errors.log
+/home/ronaldyfan/.local/share/sddm/wayland-session.log
+/home/ronaldyfan/.npm/_logs/2025-12-06T09_32_53_691Z-debug-0.log
+/home/ronaldyfan/.npm/_logs/2025-12-06T09_33_05_540Z-debug-0.log

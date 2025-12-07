@@ -1,0 +1,15 @@
+total 56
+drwxrwxr-x  4 ronaldyfan ronaldyfan 4096 Dec  7 00:09 .
+drwxr-x--- 22 ronaldyfan ronaldyfan 4096 Dec  7 00:05 ..
+drwxrwxr-x  2 ronaldyfan ronaldyfan 4096 Dec  7 00:04 .devcontainer
+-rw-rw-r--  1 ronaldyfan ronaldyfan  115 Dec  7 00:04 dir1_files.txt
+-rw-rw-r--  1 ronaldyfan ronaldyfan  139 Dec  7 00:04 dir2_files.txt
+-rw-rw-r--  1 ronaldyfan ronaldyfan    0 Dec  7 00:09 directory_info.txt
+-rw-rw-r--  1 ronaldyfan ronaldyfan  106 Dec  7 00:08 files_list.txt
+drwxrwxr-x  7 ronaldyfan ronaldyfan 4096 Dec  7 00:06 .git
+-rw-rw-r--  1 ronaldyfan ronaldyfan   61 Dec  7 00:08 numbers_copy.txt
+-rw-rw-r--  1 ronaldyfan ronaldyfan   42 Dec  7 00:04 numbers.txt
+-rw-rw-r--  1 ronaldyfan ronaldyfan 4241 Dec  7 00:04 README.md
+-rw-rw-r--  1 ronaldyfan ronaldyfan 1696 Dec  7 00:04 server.log
+-rw-rw-r--  1 ronaldyfan ronaldyfan  124 Dec  7 00:04 unsorted_data.txt
+-rw-rw-r--  1 ronaldyfan ronaldyfan  573 Dec  7 00:04 users.txt
